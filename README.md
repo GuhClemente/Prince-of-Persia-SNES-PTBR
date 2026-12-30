@@ -4,7 +4,16 @@ O clássico *Prince of Persia* de Super Nintendo, com textos traduzidos e narra�
 
 **Tradução e dublagem por [@GuhClemente](https://youtube.com/@GuhClemente)**
 
-### [Baixar o patch](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/raw/main/pacotes/Prince1_SNES_PTBR.zip)
+## Baixar
+
+| O que é | Download | Tamanho |
+|---|---|---|
+| **Patch para emulador e MiSTer FPGA** | [Prince1_SNES_PTBR.zip](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Prince1_SNES_PTBR.zip) | 5,3 MB |
+| Tutorial completo, com os scripts | [Tutorial_Prince1_SNES.zip](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Tutorial_Prince1_SNES.zip) | 0,5 MB |
+| Tutorial em PDF | [Tutorial_Prince1_SNES.pdf](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Tutorial_Prince1_SNES.pdf) | 0,4 MB |
+| Vídeo com as cenas em português | [Video_Prince1_SNES.mp4](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Video_Prince1_SNES.mp4) | 11,8 MB |
+
+[Ver todas as versões](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases)
 
 > **O jogo não vem junto.** Você precisa da sua própria cópia, versão americana (USA), em inglês e sem modificação. O patch cria uma versão em português e não altera o seu original.
 
@@ -24,7 +33,7 @@ O logotipo do título ficou como no original.
 
 ## Como instalar
 
-1. Baixe o patch e extraia o zip numa pasta.
+1. Baixe o [patch](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Prince1_SNES_PTBR.zip) e extraia o zip numa pasta.
 2. No Windows, arraste o seu jogo (`.sfc`, `.smc` ou `.zip`) para cima de `Montar.bat`.
 3. No Linux e no macOS, use `python3 dados/monta.py seu_jogo.sfc`.
 4. Copie a **pasta inteira** que foi criada para o emulador ou, no MiSTer FPGA, para `games/SNES`.
@@ -48,7 +57,7 @@ O tutorial mostra, passo a passo, como os textos, os acentos e os menus foram tr
 
 - [Ler o tutorial](tutorial/Tutorial.md)
 - [Baixar em PDF](tutorial/Tutorial.pdf)
-- [Baixar tutorial e scripts](tutorial.zip)
+- [Baixar tutorial e scripts](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Tutorial_Prince1_SNES.zip)
 
 ## Outros jogos da série
 
