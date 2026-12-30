@@ -1,0 +1,2 @@
+Coloque aqui a sua copia do jogo, versao americana (USA), com o nome usa.sfc.
+O arquivo precisa estar sem o cabecalho de 512 bytes. O prepara.py confere isso.

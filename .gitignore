@@ -1,0 +1,8 @@
+# o jogo e o que sai dele ficam so no seu computador
+*.sfc
+*.smc
+*.bin
+pronto/
+trabalho/
+saida/
+__pycache__/
