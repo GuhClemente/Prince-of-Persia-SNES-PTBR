@@ -18,6 +18,7 @@ Este tutorial mostra o caminho inteiro, do cartucho em inglês ao jogo em portug
 | Senha, opções, recordes e treino | banco 02 |
 | Avisos durante o jogo | banco 01 |
 | Letras com acento | fonte no arquivo, posição `20114` |
+| Tela de título | imagem comprimida, número 07 |
 
 O caminho, com o programa de cada etapa:
 
@@ -184,6 +185,20 @@ Esse truque se chama gancho. A palavra "THE END", que também é desenho, virou 
 
 Os nomes das pessoas ficam sempre iguais. Só os cargos mudam.
 
+### A tela de título
+
+O bloco verde embaixo do logotipo ("Prince of Persia is a registered trademark...") também é desenho, e está comprimido. Procurar essas palavras no arquivo não dá em nada.
+
+O jogo descomprime a imagem na memória e só depois a manda para a tela. O gancho entra entre as duas coisas, em `03:960a`:
+
+1. Deixe o jogo descomprimir a imagem 07.
+2. Por cima, escreva os quadradinhos novos e o mapa que diz onde cada um fica.
+3. Devolva o controle. O jogo mostra a sua versão, com o mesmo efeito de entrada.
+
+As letras saem da própria tela: o `titulo.py` roda o seu jogo até o título, recorta cada letra e escreve as frases novas com elas. Só o "é" precisou ser montado, com um acento sobre o "e".
+
+O limite é a quantidade de quadradinhos: havia 235, usados pelo texto em inglês. "Todos os direitos reservados" não cabia na largura da tela e virou "Direitos reservados".
+
 ## 9. Traduzir sem parecer tradução
 
 A tradução certa ao pé da letra costuma soar estranha.
@@ -233,7 +248,7 @@ Ele abre as 20 fases e os treinos nas duas versões, com os mesmos botões, e co
 - Pular a abertura com Start
 - Todos os menus, a tela de senha e as opções
 - Todas as fases abrindo
-- Morte, pausa e avisos de tempo
+- Morte, pausa e avisos de tempo: minutos, segundos e tempo esgotado
 - Final e créditos até a última linha
 
 ## 12. Fazer o patch
@@ -253,7 +268,7 @@ Programas gratuitos como o Floating IPS criam o patch a partir dos dois arquivos
 
 ## 14. O que este trabalho não cobre
 
-- O logotipo do título ficou como no original.
+- O logotipo *Prince of Persia* ficou como no original.
 - As fases foram abertas e comparadas, mas não jogadas até o fim.
 - As vozes: a dublagem está pronta no patch, mas não é explicada aqui.
 
@@ -265,6 +280,7 @@ Programas gratuitos como o Floating IPS criam o patch a partir dos dois arquivos
 | `ferramentas/textos.py` | lista os textos e os endereços |
 | `ferramentas/dis.py` | mostra o código do jogo e quem usa um endereço |
 | `ferramentas/monta.py` | cria o jogo em português, só com textos |
+| `ferramentas/titulo.py` | escreve a tela de título com as letras do jogo |
 | `ferramentas/roda.py` | roda o jogo sozinho e tira fotos |
 | `ferramentas/fases.py` | compara todas as fases com o original |
 

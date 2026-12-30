@@ -8,7 +8,7 @@ O clássico *Prince of Persia* de Super Nintendo, com textos traduzidos e narra�
 
 | O que é | Download | Tamanho |
 |---|---|---|
-| **Patch para emulador e MiSTer FPGA** | [Prince1_SNES_PTBR.zip](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Prince1_SNES_PTBR.zip) | 5,3 MB |
+| **Patch para emulador e MiSTer FPGA** | [Prince1_SNES_PTBR.zip](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Prince1_SNES_PTBR.zip) | 5,4 MB |
 | Tutorial completo, com os scripts | [Tutorial_Prince1_SNES.zip](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Tutorial_Prince1_SNES.zip) | 0,5 MB |
 | Tutorial em PDF | [Tutorial_Prince1_SNES.pdf](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Tutorial_Prince1_SNES.pdf) | 0,4 MB |
 | Vídeo com as cenas em português | [Video_Prince1_SNES.mp4](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/releases/latest/download/Video_Prince1_SNES.mp4) | 11,8 MB |
@@ -25,11 +25,11 @@ O clássico *Prince of Persia* de Super Nintendo, com textos traduzidos e narra�
 ## O que foi feito
 
 - 8 narrações: 7 na abertura e 1 no final
-- Abertura, final e créditos
+- Abertura, tela de título, final e créditos
 - Menus, opções, senha, recordes e modo de treino
 - Avisos durante o jogo
 
-O logotipo do título ficou como no original.
+O logotipo *Prince of Persia* e os nomes das empresas ficaram como no original.
 
 ## Como instalar
 
@@ -45,7 +45,7 @@ Se aparecer que não é a versão certa do jogo, a sua cópia é diferente da us
 
 ## O que já foi testado
 
-- **No emulador:** abertura, menus, começo das 20 fases e dos treinos, final e créditos.
+- **No emulador:** abertura, menus, começo das 20 fases e dos treinos, final, créditos e todos os avisos de tempo.
 - **No MiSTer FPGA:** abertura, as 8 narrações, menu, começo da primeira fase com controle e final.
 - **Falta:** jogar todas as fases até o fim.
 

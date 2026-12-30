@@ -112,5 +112,11 @@ def recua(a_, z, n_, V):            # os numeros vem logo depois da palavra, que
         if D[i] in (0x8d, 0xad, 0xbd, 0x9d) and D[i + 1] in V and D[i + 2] == 8: D[i + 1] -= n_; q += 1
     assert q == 6, q
 recua(0xca5a, 0xca93, 1, (0x5c, 0x5d, 0x5e)); recua(0xcaab, 0xcae6, 2, (0x5f, 0x60, 0x61))
+# ---- tela de titulo (imagem 07): depois de o jogo descomprimir e antes de mandar para o video, troca os desenhos e o mapa na memoria (7e:2800 e 7e:2000)
+import titulo
+DS, MP = titulo.dados(); g = bytearray(b'\x22\x19\xb5\x00\x08\xc2\x30')
+for destino, b_ in [(0x7e2800 + n * 32, d) for n, d in DS] + [(0x7e2000 + p, d) for p, d in MP]:
+    g += b'\xa2\0\0' + b'\xbf' + guarda(b_).to_bytes(2, 'little') + b'\x03' + b'\x9f' + destino.to_bytes(3, 'little') + b'\xe8\xe8\xe0' + len(b_).to_bytes(2, 'little') + b'\xd0\xf1'
+g += b'\x28\x6b'; troca(3, 0x960a, b'\x22\x19\xb5\x00', b'\x22' + guarda(bytes(g)).to_bytes(2, 'little') + b'\x03')
 print('banco 3 usado ate', hex(T))
 D[0x7fdc:0x7fe0] = b'\xff\xff\0\0'; s = sum(D) & 0xffff; D[0x7fdc:0x7fe0] = (s ^ 0xffff).to_bytes(2, 'little') + s.to_bytes(2, 'little'); open(sys.argv[1], 'wb').write(D); print('ok', len(c), 'bytes de codigo', {k: hex(v) for k, v in R.items()})
