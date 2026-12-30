@@ -46,7 +46,7 @@ Se aparecer que não é a versão certa do jogo, a sua cópia é diferente da us
 ## O que já foi testado
 
 - **No emulador:** abertura, menus, começo das 20 fases e dos treinos, final e créditos.
-- **No MiSTer FPGA:** ainda não.
+- **No MiSTer FPGA:** abertura, as 8 narrações, menu, começo da primeira fase com controle e final.
 - **Falta:** jogar todas as fases até o fim.
 
 Encontrou um erro? [Conte aqui](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/issues), de preferência com uma foto da tela.
